@@ -4,17 +4,17 @@ const express = require('express');
 const app = express();
 const router = express.Router();
 const bodyParser = require('body-parser');
-const api = require('./router/api');
+const api = require('./routes/api');
 
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(bodyParser.json());
 
 const port = process.env.PORT || 3001;
 
-// Registrando rota
+// Route registring
 app.use('/api', api);
 
-// Iniciando Servidor
+// Server starting
 app.listen(port);
 console.log('Conexão estabelecida na porta ' + port);
 console.log('Para encerrar, digite CTRL + C');

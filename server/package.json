@@ -1,5 +1,5 @@
 {
-  "name": "teste-pratico-frontend",
+  "name": "challenge-frontend-ml",
   "version": "1.0.0",
   "description": "Challenge Front-End ML",
   "main": "server.js",
@@ -14,8 +14,8 @@
   ],
   "author": "Alden Fachetti",
   "devDependencies": {
-    "express": "~4.0.0",
-    "body-parser": "~1.0.1",
+    "body-parser": "^1.19.0",
+    "express": "^4.17.1",
     "request": "^2.83.0"
   }
 }
