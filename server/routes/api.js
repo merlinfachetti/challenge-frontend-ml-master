@@ -15,10 +15,10 @@ router.route('/')
 
   // GET http://localhost:3001/api
   .get(function(req, res) {
-    res.send({'Mensagem': 'API para o Teste Prático de Frontend'});
+    res.send({'Mensagem': 'API Challenge Frontend ML'});
   });
 
-// router /api/items?q=:query
+// routes /api/items?q=:query
 // ----------------------------------------------------
 router.route('/items')
 
@@ -81,7 +81,7 @@ router.route('/items')
     });
   })
 
-// router /api/items/:id
+// routes /api/items/:id
 // ----------------------------------------------------
 router.route('/items/:id')
 

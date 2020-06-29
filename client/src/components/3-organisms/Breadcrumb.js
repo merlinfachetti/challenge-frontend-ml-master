@@ -18,7 +18,7 @@ class Breadcrumb extends Component {
           </ol>
         </div>
       </section>
-      );
+    );
   }
 }
 

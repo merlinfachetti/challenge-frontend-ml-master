@@ -3,7 +3,6 @@ import { withRouter } from "react-router-dom";
 import SubmitSearch from './../1-atoms/SubmitSearch';
 
 class SearchForm extends Component {
-
   constructor(props) {
     super(props);
     this.state = { termsSearch: '' };
@@ -27,7 +26,7 @@ class SearchForm extends Component {
   render() {
     return (
      <form className="site-search-items" onSubmit={this.formPreventDefault}>
-      <input 
+      <input
         onChange={this.setTermsSearch}
         value={this.state.termsSearch}
         type="search"
@@ -37,10 +36,8 @@ class SearchForm extends Component {
         placeholder="Digite o que precisa..."/>
       <SubmitSearch/>
      </form>
-     );
+    );
   }
 }
 
 export default withRouter(SearchForm);
-
-

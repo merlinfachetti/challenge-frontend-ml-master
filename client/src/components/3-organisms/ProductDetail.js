@@ -2,15 +2,13 @@ import React, { Component } from 'react';
 import Breadcrumb from './Breadcrumb';
 
 class ProductDetail extends Component {
-
   constructor(props) {
     super(props);
     this.state = { item : {}, isLoading : "true" };
   }
 
   componentDidMount(){
-
-    const id = this.props.match.params.id;    
+    const id = this.props.match.params.id;
 
     fetch( `http://localhost:3001/api/items/${id}`, { method: 'GET'} )
     .then((response) => {
@@ -30,6 +28,7 @@ class ProductDetail extends Component {
     if ( !this.state.isLoading ) {
       const { picture, title, condition, sold_quantity, price, description } = this.state;
       const { currency, amount, decimals } = price;
+
       return (
         <div>
           <Breadcrumb/>
@@ -58,7 +57,7 @@ class ProductDetail extends Component {
             </div>
           </article>
         </div>
-        );
+      );
     } else {
       return null;
     }

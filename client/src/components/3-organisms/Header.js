@@ -11,7 +11,7 @@ class Header extends Component {
           <SearchForm/>
         </div>
       </header>
-      );
+    );
   }
 }
 
